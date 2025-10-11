@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1>Hi, I'm Teresa! 👋</h1>
+<p>
+I'm a Senior Computer Science student at The University of Houston 
+<br>
+Below are some of the projects I've been working on.
+</p>
 
-<!--
-**TeresaVu22/TeresaVu22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>📚 Academic Projects:</h2>
+<ul>
+<li>
+<b><a > (Java)</a></b>
+<br>
+<i></i>
+</li>
+<br>
+<li>
+<b><a > (Java)</a></b>
+<br>
+<i></i>
+</li>
+</ul>
 
-Here are some ideas to get you started:
+<h2>🚀 Personal Projects:</h2>
+<ul>
+<li>
+<b><a > </a></b>
+<br>
+<i></i>
+</li>
+<br>
+<li>
+<b><a ></a></b>
+<br>
+<i></i>
+</li>
+</ul>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>🛠️ Technical Skills:</h2>
+<ul>
+<li><b>Languages:</b> Java, Python, C++, HTML/CSS, JavaScript</li>
+<li><b>Developer Tools:</b> Git, GitHub, VS Code, Linux/Windows Terminal, React</li>
+<li><b>Areas of Interest:</b> Cybersecurity </li>
+</ul>
+
+<h2>🤳 Connect with me:</h2>
+<a >
+<img  />
+</a>
