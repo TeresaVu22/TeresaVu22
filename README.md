@@ -8,7 +8,7 @@ Below are some of the projects I've been working on.
 <h2>📚 Academic Projects:</h2>
 <ul>
 <li>
-<b><a href="https://github.com/YOUR-ORG/CIS4375-Team1">The Executive Parlor – Salon Web App</a> (React, Vite, JavaScript, CSS)</b>
+<b><a href="https://github.com/K-az23/CIS4375-Team1">The Executive Parlor – Salon Web App</a> (React, Vite, JavaScript, CSS)</b>
 <br>
 <i>Team project for a real hair replacement salon. I led the front end: a public site, a customer portal for booking (Setmore), ordering and paying for custom hair systems (Stripe), and an owner dashboard for appointments, orders, inventory and reports. Includes role-based login and a responsive design.</i>
 </li>
